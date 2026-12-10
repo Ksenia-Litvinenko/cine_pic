@@ -13,6 +13,12 @@ let favorites = [];
 let wheelAngle = 0;
 let isSpinning = false;
 
+const btn = document.querySelector('#topTvBtn');
+btn.addEventListener('click', () => {
+    gtag('event', 'order-button_clicked');
+    console.log('Дані відправлено');
+});
+
 const wheelColors = [
     "#e50914", "#222222", "#b20710", "#2f2f2f",
     "#8a050d", "#3a3a3a", "#c91822", "#1f1f1f"
